@@ -29,7 +29,7 @@ If you like Xash3D FWGS, consider supporting individual engine maintainers. By s
 * [A set of small improvements](Documentation/), without broken compatibility.
 
 ## What this fork adds
-This fork ([aluzed/cstrike-17](https://github.com/aluzed/cstrike-17)) keeps the network protocol, the game library interfaces and the simulation untouched: its clients play on any GoldSrc or Xash3D server. On top of upstream it adds:
+This fork ([aluzed/cstrike-17](https://github.com/aluzed/cstrike-17)) keeps the engine's network protocol (49), the game library interfaces and the simulation untouched. The games built here have their own game protocol on top of it: Counter-Strike 1.7 (`cs17-1`) and Half-Life 1.5 (`hl15-1`) play only with servers of the same game, and refuse a GoldSrc or stock Xash3D server at connection with a message saying why. On top of upstream it adds:
 
 * **A Vulkan renderer, `ref_vk`** ([Documentation/ref-vk.md](Documentation/ref-vk.md)). First a drop-in replacement for `ref_gl`, checked frame by frame against it; then, opt-in:
   * HDR, tonemapping, bloom, SSAO, FXAA/SMAA, sharpening;
