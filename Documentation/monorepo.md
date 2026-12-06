@@ -6,12 +6,12 @@ installed from one checkout.
 
 | Folder | What | Imported from |
 |--------|------|---------------|
-| `.` | the Xash3D FWGS engine, its renderers (`ref_vk`...), the dedicated server, the scripts and the installer | [FWGS/xash3d-fwgs](https://github.com/FWGS/xash3d-fwgs), fork [aluzed/xash3d-fwgs](https://github.com/aluzed/xash3d-fwgs) |
+| `.` | the Xash3D FWGS engine, its renderers (`ref_vk`...), the dedicated server, the scripts and the installer | [FWGS/xash3d-fwgs](https://github.com/FWGS/xash3d-fwgs), fork [aluzed/cstrike-17](https://github.com/aluzed/cstrike-17) (formerly aluzed/xash3d-fwgs) |
 | `3rdparty/mainui` | Half-Life's menus | [aluzed/mainui_cpp](https://github.com/aluzed/mainui_cpp) `master` @ 16a6c4a (fork of FWGS/mainui_cpp) |
 | `3rdparty/mainui/miniutl` | | FWGS/miniutl @ 048a416 |
 | `halflife-15` | Half-Life's game libraries (hlsdk-portable) | [FWGS/hlsdk-portable](https://github.com/FWGS/hlsdk-portable) `master` @ 6c168fc |
 | `halflife-15/freevgui` | | FWGS/freevgui @ 73bfb46 |
-| `cstrike-17` | Counter-Strike: client, extras, build | [aluzed/cs16-client](https://github.com/aluzed/cs16-client) `main` @ a08796b (fork of Velaron/cs16-client) |
+| `cstrike-17` | Counter-Strike: client, extras, build | aluzed/cs16-client `main` @ a08796b (fork of Velaron/cs16-client, since deleted: its history is in this repository) |
 | `cstrike-17/3rdparty/ReGameDLL_CS` | Counter-Strike's server game library: weapons, purchases, the molotov | Velaron/ReGameDLL_CS @ 7be9d59, with the commits of story 054 (molotov, full ammo) on top: 387ef1d, bc72398, 9b0739e |
 | `cstrike-17/3rdparty/ReGameDLL_CS/regamedll/extra/cssdk` | | s1lentq/CSSDK @ a09ee09 |
 | `cstrike-17/3rdparty/mainui_cpp` | Counter-Strike's menus (buy menu, crosshair options) | [aluzed/mainui_cpp](https://github.com/aluzed/mainui_cpp) `crosshair-options` @ 0d6cb52 |

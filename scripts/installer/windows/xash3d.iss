@@ -24,7 +24,7 @@ AppName={#Product}
 AppVersion={#Version}
 AppVerName={#Product} (unofficial build {#Version})
 AppPublisher=aluzed
-AppPublisherURL=https://github.com/aluzed/xash3d-fwgs
+AppPublisherURL=https://github.com/aluzed/cstrike-17
 ; per user: the engine writes its settings, saves and screenshots next to itself
 PrivilegesRequired=lowest
 ; an earlier set (052, "Xash3D FWGS") is upgraded in its own folder: same AppId
